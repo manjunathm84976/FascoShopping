@@ -1,0 +1,238 @@
+.hero-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+  gap: 20px;
+  flex-wrap: wrap;
+  background-color: #fff;
+}
+
+.hero-item img {
+  width: 100%;
+  max-width: 320px;
+  border-radius: 16px;
+  object-fit: cover;
+}
+
+.hero-center {
+  max-width: 400px;
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+}
+
+.hero-top-img{
+  width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+  background: #E0E0E0;
+}
+
+.hero-bottom-img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+.hero-title {
+  font-size: 50px !important;
+  font-weight: 600 !important;
+  margin: 0 !important;
+}
+
+.hero-sale {
+  font-size: 100px !important;
+  font-weight: 700 !important;
+  color: transparent !important;
+  -webkit-text-stroke: 1px #000;
+  margin: 0 !important;
+}
+
+.hero-subtitle {
+  font-size: 14px;
+  margin: 10px 0;
+  color: #555;
+}
+
+.hero-button {
+  background-color: #000 !important;
+  color: #fff !important;
+  border-radius: 6px !important;
+  padding: 10px 24px !important;
+  margin-top: 10px;
+  margin-bottom: 20px;
+  font-size: 20px;
+}
+
+.new-arr{
+  text-align: center;
+  font-size: 32px !important;
+  font-weight: bold !important;
+  color: #484848;
+}
+
+.new-arr2{
+  text-align: center;
+  font-size: 10px !important;
+  font-weight: none !important;
+  color: #8A8A8A;
+}
+
+.view-more{
+   width: 100%;
+  max-width: 120px;
+  padding: 12px;
+  background-color: black !important;
+  color: white !important;
+  // border: none;
+  font-weight: bold;
+  // cursor: pointer;
+  border-radius: 5px;
+  margin-left: 650px !important;
+   margin-top: 30px !important;
+  margin-bottom: 30px !important;
+}
+
+.fashion{
+  border:1px solid #FAFAFA !important;
+  padding: 10px;
+  color: #8A8A8A;
+  border-radius: 10px;
+  font-size: 14px !important;
+}
+.fashion1{
+  border:1px solid black !important;
+  padding: 10px;
+  background-color: #000;
+  color:white;
+  border-radius: 10px;
+   font-size: 14px !important;
+}
+.name1{
+ padding-left: 940px;
+ padding-top: 20px !important;
+ font-size: 14px !important;
+ color: #767676;
+}
+.name2{
+ padding-left: 940px;
+ font-family: "Volkhov" !important;
+ font-size: 32px !important;
+  font-weight: bold !important;
+}
+.name3{
+ padding-left: 940px;
+ font-size: 14px !important;
+ text-decoration: underline;
+ padding-top:10px ;
+
+}
+.name4{
+   padding-top:10px ;
+ padding-left: 940px;
+  font-size: 14px !important;
+   color: #767676;
+}
+.size{
+   padding-top:10px ;
+ padding-left: 940px;
+  font-size: 14px !important;
+    color: #767676;
+}
+.msize{
+margin-top: 8px !important;
+margin-left: 10px !important;
+ padding: 1px 10px 1px 10px !important ;
+ border-radius: 10px;
+ margin-left: 20px;
+ border: 1px solid black;
+ color: #fff;
+ background: #000;
+ text-align: center;
+}
+.money{
+   padding-left: 940px;
+   padding-top: 10px;
+   font-size: 24px !important;
+}
+.buybtn{
+  width: 100%;
+  height: 50px;
+  max-width: 160px;
+  padding: 12px;
+  background-color: black !important;
+  color: white !important;
+  // border: none;
+  font-weight: bold;
+  // cursor: pointer;
+  border-radius: 8px !important;
+  margin-left: 940px !important;
+   margin-top: 30px !important;
+  margin-bottom: 30px !important;
+}
+
+// .boxCont1{
+//   // background: #fff !important;
+// }
+.text1{
+  padding-top:12px;
+  font-size: 28px !important;
+  font-family: "Volkhov" !important;
+  text-align: center;
+}
+.text2{
+  text-align: center;
+  color: #8A8A8A;
+    font-size: 12px !important;
+}
+.img10{
+  height: 285px;
+  padding-top: 40px;
+}
+
+.boxCont1{
+  background-color: "boxCont1" !important;
+}
+.cust1{
+   padding-top:40px;
+  font-size: 28px !important;
+  font-family: "Volkhov" !important;
+  text-align: center;
+}
+.desc{
+    text-align: center;
+  color: #8A8A8A;
+    font-size: 12px !important;
+}
+
+
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .hero-sale {
+    font-size: 42px !important;
+  }
+
+  .hero-title {
+    font-size: 20px !important;
+  }
+
+  .hero-item img,
+  .hero-top-img,
+  .hero-bottom-img {
+    max-width: 90%;
+  }
+
+  .hero-center {
+    max-width: 90%;
+  }
+}

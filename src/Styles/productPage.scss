@@ -1,0 +1,41 @@
+.product-detail {
+  padding: 60px;
+}
+
+.image-gallery {
+  display: flex;
+  gap: 30px;
+}
+
+.thumbnails {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.thumbnails img {
+  width: 60px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumbnails img:hover {
+  border-color: #000;
+}
+
+.main-image img {
+  width: 100%;
+  max-width: 400px;
+  object-fit: contain;
+}
+
+.sale-timer {
+  margin-top: 10px;
+  background: #ffe5e5;
+  padding: 10px;
+  color: red;
+  font-weight: bold;
+  width: fit-content;
+}

@@ -1,0 +1,204 @@
+.promo-container {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 80px;
+  background: #FAFAFA;
+  flex-wrap: wrap;
+}
+
+.promo-left {
+  flex: 1;
+  max-width: 40%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.promo-title {
+  font-size: 36px;
+  font-weight: bold;
+  margin-bottom: 20px !important;
+}
+
+.promo-desc {
+  color: #555;
+  font-size: 16px;
+  margin-bottom: 20px !important;
+}
+
+.promo-button {
+  background-color: #000 !important;
+  color: #fff !important;
+  width: 140px;
+  height: 45px;
+  border-radius: 8px;
+  font-size: 14px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  margin-bottom: 30px !important;
+}
+
+.promo-countdown-title {
+
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 10px !important;
+}
+
+.promo-timer {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.time-box {
+  background: #fff;
+  padding: 15px 20px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0px 2px 8px rgba(0,0,0,0.1);
+}
+
+.time-value {
+  font-family: 'Digital Numbers' !important;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.time-label {
+  font-size: 14px;
+  color: #555;
+}
+
+.promo-right {
+  flex: 1;
+  max-width: 50%;
+  position: relative;
+  height: 500px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+// .promo-image {
+//   position: absolute;
+//   width: 320px;
+//   height: 100%;
+//   background-size: cover;
+//   background-position: center;
+//   border-radius: 16px;
+//   transition: all 0.5s ease;
+// }
+
+// .back-image {
+//   transform: scale(0.85);
+//   top: 30px;
+//   left: 30px;
+//   opacity: 0.4;
+//   z-index: 1;
+// }
+
+// .front-image {
+//   z-index: 2;
+//   box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.2);
+// }
+
+// .discount-box {
+//   position: absolute;
+//   bottom: 20px;
+//   left: 20px;
+//   background: #fff;
+//   padding: 12px 20px;
+//   border-radius: 10px;
+//   box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+// }
+
+// .slider-controls {
+//   position: absolute;
+//   bottom: -40px;
+//   left: 50%;
+//   transform: translateX(-50%);
+//   display: flex;
+//   gap: 20px;
+// }
+
+// .slider-controls button {
+//   background: #fff !important;
+//   border-radius: 50%;
+//   box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+// }
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .promo-container {
+    flex-direction: column;
+    align-items: center;
+    padding: 40px 30px;
+  }
+
+  .promo-left, .promo-right {
+    max-width: 100%;
+    width: 100%;
+    text-align: center;
+  }
+
+  .promo-title {
+    font-size: 28px;
+  }
+
+  .promo-timer {
+    justify-content: center;
+  }
+
+  // .promo-right {
+  //   height: 400px;
+  // }
+
+  // .promo-image {
+  //   width: 260px;
+  // }
+
+  // .back-image {
+  //   top: 25px;
+  //   left: 20px;
+  // }
+}
+
+@media (max-width: 600px) {
+  .promo-title {
+    font-size: 24px;
+  }
+
+  .promo-desc {
+    font-size: 14px;
+  }
+
+  .promo-button {
+    width: 120px;
+    height: 40px;
+    font-size: 13px;
+  }
+
+  .time-box {
+    padding: 10px 14px;
+  }
+
+  .time-value {
+    font-size: 18px;
+  }
+
+  .time-label {
+    font-size: 12px;
+  }
+
+  // .promo-right {
+  //   height: 350px;
+  // }
+
+  // .promo-image {
+  //   width: 220px;
+  // }
+
+  // .slider-controls {
+  //   gap: 15px;
+  // }
+}

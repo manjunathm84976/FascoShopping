@@ -1,0 +1,168 @@
+.cart-modal {
+  position: fixed;
+  top: 0;
+  right: -100%;
+  width: 100%;
+  max-width: 400px;
+  height: 100vh;
+  background: #fff;
+  z-index: 1301;
+  transition: right 0.3s ease-in-out;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.2);
+  padding: 24px;
+  overflow-y: auto;
+  
+}
+
+.cart-modal.open {
+  right: 0;
+}
+
+.cart-backdrop {
+  z-index: 1300;
+  background-color: rgba(0, 0, 0, 0.5);
+}
+
+.cart-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+// .cart-title {
+//   font-size:  !important;
+//   font-weight: bold;
+
+// }
+
+.shipping-text {
+  margin: 10px 0 20px;
+  font-size: 14px;
+}
+
+.cart-body {
+  margin-bottom: 20px;
+
+}
+
+.cart-item {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.item-image {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+.item-info {
+  flex: 1;
+}
+
+.item-title {
+  font-weight: bold;
+  font-size: 15px;
+}
+
+.item-color {
+  font-size: 13px;
+  color: #555;
+}
+
+.item-price {
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.qty-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 6px;
+}
+
+.qty {
+  width: 30px;
+  text-align: center;
+  border: 1px solid #ccc;
+  padding: 3px 6px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.wrap-option {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  margin: 16px 0;
+}
+
+.subtotal-row {
+  display: flex;
+  justify-content: space-between;
+  font-weight: bold;
+  font-size: 16px;
+  margin-bottom: 16px;
+}
+
+.checkout-btn {
+  background: #000 !important;
+  color: white !important;
+  border-radius: 8px !important;
+  padding: 12px 0 !important;
+  font-weight: bold !important;
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.viewcart-btn {
+  text-transform: none !important;
+  font-weight: bold;
+  font-size: 14px;
+  color: #000 !important;
+}
+
+.empty-text {
+  margin-top: 30px;
+  text-align: center;
+  font-size: 14px;
+  color: gray;
+}
+
+.divider {
+  margin: 20px 0;
+}
+
+.divider1{
+  margin-bottom: 60px !important;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .cart-modal {
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  .item-image {
+    width: 64px;
+    height: 64px;
+  }
+
+  .cart-title {
+    font-size: 18px;
+  }
+
+  .shipping-text, .item-color, .item-price {
+    font-size: 13px;
+
+  }
+
+  .checkout-btn, .viewcart-btn {
+    font-size: 14px;
+  }
+}
